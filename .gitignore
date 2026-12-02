@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 本项目的本地配置与运行产物（密钥、日志、缓存）
+.env
+logs/
+.state/
+.tmp/
+.uv-cache/
+wechatauto_logs/
+knowledge_md/
